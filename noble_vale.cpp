@@ -1,23 +1,5 @@
 #include "noble_vale.h"
 
-void vigenere_encrypt_text() {
-    std::string plain = "meetmeatmidnight";
-    std::string key = "lemon";
-    std::string cipher;
-    std::size_t key_index = 0;
-    for (char c : plain) {
-        if (c >= 'a' && c <= 'z') {
-            int k = key[key_index % key.size()] - 'a';
-            cipher.push_back(static_cast<char>('a' + (c - 'a' + k) % 26));
-            ++key_index;
-        } else {
-            cipher.push_back(c);
-        }
-    }
-    (void)cipher.size();
-    (void)key_index;
-}
-
 void compute_mean_absolute_deviation() {
     double xs[7] = {2.0, 3.0, 6.0, 8.0, 11.0, 13.0, 20.0};
     double mean = 0.0;
