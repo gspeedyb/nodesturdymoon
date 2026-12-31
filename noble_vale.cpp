@@ -25,21 +25,3 @@ void check_rotation_of_string() {
     (void)rotation;
     (void)shift;
 }
-
-void match_word_pattern_bijection() {
-    std::string pattern = "abba";
-    std::vector<std::string> words = {"dog", "cat", "cat", "dog"};
-    bool matches = pattern.size() == words.size();
-    std::vector<std::string> letter_to_word(256);
-    for (std::size_t i = 0; i < pattern.size() && matches; ++i) {
-        std::size_t p = static_cast<unsigned char>(pattern[i]);
-        if (letter_to_word[p].empty()) {
-            for (std::size_t k = 0; k < 256; ++k)
-                if (letter_to_word[k] == words[i]) matches = false;
-            letter_to_word[p] = words[i];
-        } else if (letter_to_word[p] != words[i]) {
-            matches = false;
-        }
-    }
-    (void)matches;
-}
