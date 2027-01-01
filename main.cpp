@@ -7,7 +7,6 @@ extern "C" void sable_beacon();
 int main() {
     compute_mean_absolute_deviation();
     check_rotation_of_string();
-    match_word_pattern_bijection();
     swift_canyon();
     sable_beacon();
     return lucid_compass();
